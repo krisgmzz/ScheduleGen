@@ -1,0 +1,36 @@
+{
+  "intereses": [
+    {
+      "codigo": "FI1102",
+      "grupos": [
+        7
+      ]
+    },
+    {
+      "codigo": "FI1201",
+      "grupos": [
+        16
+      ]
+    },
+    {
+      "codigo": "MA2104",
+      "grupos": [
+        4
+      ]
+    },
+    {
+      "codigo": "MA2105",
+      "grupos": [
+        2
+      ]
+    },
+    {
+      "codigo": "CE1105",
+      "grupos": [
+        1
+      ]
+    }
+  ],
+  "creditos_minimos": 8,
+  "creditos_maximos": 10
+}

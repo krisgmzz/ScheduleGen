@@ -39,3 +39,6 @@ Etapa_1/Catalogo.json
 Etapa_3/Catalogo.json
 Etapa_3/Resultado.json
 Etapa_2/build/
+
+out/
+*.class
