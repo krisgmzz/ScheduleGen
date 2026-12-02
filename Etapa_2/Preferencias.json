@@ -21,7 +21,7 @@
     {
       "codigo": "MA2105",
       "grupos": [
-        1
+        2
       ]
     },
     {
@@ -32,12 +32,6 @@
     },
     {
       "codigo": "CE2103",
-      "grupos": [
-        1
-      ]
-    },
-    {
-      "codigo": "FI1102",
       "grupos": [
         1
       ]
