@@ -29,6 +29,18 @@
       "grupos": [
         1
       ]
+    },
+    {
+      "codigo": "CE2103",
+      "grupos": [
+        1
+      ]
+    },
+    {
+      "codigo": "FI1102",
+      "grupos": [
+        1
+      ]
     }
   ],
   "creditos_minimos": 8,

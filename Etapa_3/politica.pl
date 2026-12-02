@@ -16,7 +16,7 @@
 % Porcentaje máximo de créditos que puede aportar cada carrera.
 % Con 100 se permiten combinaciones de una sola carrera.
 % El valor de 100 es un parámetro modificable.
-max_porcentaje_carrera('Ingeniería en Computadores', 60).
+max_porcentaje_carrera('Ingeniería en Computadores', 100).
 max_porcentaje_carrera('Ingeniería Agrícola', 100).
 
 % Máximo de cursos de una misma área dentro de una combinación.
